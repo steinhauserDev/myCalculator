@@ -1,0 +1,6 @@
+11/07/25
+    - made github repository
+    - added basic readme
+    - created java project
+    - made this progress file
+    - pushed update to github so all this is on there
